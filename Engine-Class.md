@@ -2,7 +2,7 @@
 
 Methods:
 
-# RandomString
+## RandomString
 Create random string with some length of 32 symbols:
 ```
 echo $Engine->RandomString(32);
