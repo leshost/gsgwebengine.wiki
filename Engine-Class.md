@@ -1,6 +1,4 @@
-# Engine Class
-
-Methods:
+# Methods:
 
 ## RandomString
 Create random string with some length of 32 symbols:
