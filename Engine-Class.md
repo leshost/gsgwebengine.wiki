@@ -8,6 +8,20 @@ echo $Engine->RandomString(32);
 
 ## VerifyGet
 ```
+$Engine->VerifyGet
+(
+	array
+	(
+		array
+		(
+			'Name' => 'Key',
+			'Rule' => '',
+			'Match' => '',
+			'Sense' => '',
+			'Error' => 'Variable Key not found'
+		)
+	)
+);
 ```
 
 ## VerifyPost
