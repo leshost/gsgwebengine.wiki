@@ -49,6 +49,19 @@ ForgotPassword
 
 PasswordRestore
 
-Error
-
+## Error
+Create error message:
+```
+if(!isset($_GET['id']))
+{
+	$Error->Message('Get variable not found');
+}
+```
+Run code only if no errors:
+```
+if($Error->State)
+{
+	// Code that run if no errors
+}
+```
 
