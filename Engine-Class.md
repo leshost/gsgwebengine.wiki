@@ -2,11 +2,15 @@
 
 Methods:
 
-CheckClause
+# RandomString
+Create random string with some length of 32 symbols:
+```
+echo $Engine->RandomString(32);
+```
 
-RandomString
-
-VerifyGet
+## VerifyGet
+```
+```
 
 ## VerifyPost
 ```
@@ -41,13 +45,6 @@ $Engine->VerifyPost
 	)
 );
 ```
-SignIn
-
-SignUp
-
-ForgotPassword
-
-PasswordRestore
 
 ## Error
 Create error message:
